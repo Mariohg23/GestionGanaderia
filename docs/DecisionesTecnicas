@@ -1,1 +1,7 @@
+# Decisiones técnicas
+
+- Se utiliza una base de datos relacional para garantizar integridad de datos.
+- Se usa un identificador interno (id_animal) como clave primaria.
+- El número de crotal se define como clave única.
+- Las imágenes no se almacenan en la base de datos, solo su ruta.
 
