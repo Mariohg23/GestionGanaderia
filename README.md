@@ -7,24 +7,25 @@ En la V.1 se busca una version de escritorio a nivel local, pero siempre con esc
 Como tecnologías princiapales en esta primera version utilizaremos java, sql y javaFX.
 
 FASES:
-·1. Diseño BBDD.
+
+·1 Diseño BBDD.
   -Entidades principales.
   -Diagrama E/R.
   
-·2. Crear BBDD.
+·2 Crear BBDD.
   -Analisis de requisitos de datos.
   -Modelado E/R (Concept).
   -Modelo Relacional (Logic).
   -Script SQL.
   -Pruebas SQL.
 
-·3- Backend en Java.
+·3 Backend en Java.
   -Estructura del proyecto.
   -Conexión BBDD.
   
-·4. Interfaz Gráfica.
+·4 Interfaz Gráfica.
   - Funcionalidades iniciales.
   - Gestión de imágenes.
-  - 
-·5. Funciones Avanzadas.
+    
+·5 Funciones Avanzadas.
   -Ideas: Arbol genealógico, Historial de partos, Alertas edades, Exportar datos a PDF...
