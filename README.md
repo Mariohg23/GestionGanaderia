@@ -1,6 +1,8 @@
 # GestionGanaderia
 Programa para la gestión y organización de una ganadería como proyecto personal.
 
+![diagrama E/R](./diagrama/modelo_er.png)
+
 La creación de este programa se centra en ayudar al ganadero a tener un mejor control sobre sus animales, recogiendo todos los datos importantes de estos para asi poder reconocerlos en cualquier circustancia, ayudando a evitar la mala genética por mezclar demasiado la misma sangre, conociendo con exactitud cuantos animales hay en una parcela y cuales son, conocer, basandose en datos reales la productividad de cada ejemplar, etc.
 
 En la V.1 se busca una version de escritorio a nivel local, pero siempre con escalabilidad para en un futuro poder tener aplicaciones web o moviles.
