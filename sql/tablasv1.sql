@@ -102,3 +102,55 @@ VALUES (
 
 -- 3. Guardamos los cambios
 COMMIT;
+
+INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, nombre, observaciones, id_parcela)
+VALUES (
+    '0709', 
+    'Vaca', 
+    'Limusina', 
+    'H', 
+    TO_DATE('25/08/2023', 'DD/MM/YYYY'), 
+    'ACTIVO', 
+    'Sesaza', 
+    'Pía colorada', 
+    1 -- Este es el ID de la parcela "Mi Carro"
+);
+
+INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, nombre, observaciones, id_parcela)
+VALUES (
+    '3348', 
+    'Vaca', 
+    'Limusina', 
+    'H', 
+    TO_DATE('25/08/2021', 'DD/MM/YYYY'), 
+    'ACTIVO', 
+    'Margarita', 
+    'Amarilla', 
+    1 -- Este es el ID de la parcela "M Carro"
+
+INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, nombre, observaciones, id_parcela)
+VALUES (
+    '0459', 
+    'Vaca', 
+    'Limusina', 
+    'H', 
+    TO_DATE('25/08/2022', 'DD/MM/YYYY'), 
+    'ACTIVO', 
+    'Jabata', 
+    'Colorada', 
+    1 -- Este es el ID de la parcela "M Carro"
+
+INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, nombre, observaciones, id_parcela)
+VALUES (
+    '5283', 
+    'Vaca', 
+    'Limusina', 
+    'H', 
+    TO_DATE('25/08/2023', 'DD/MM/YYYY'), 
+    'ACTIVO', 
+    'Flaca', 
+    'Negra', 
+    1 -- Este es el ID de la parcela "M Carro"
+
+-- 3. Guardamos los cambios
+COMMIT;
