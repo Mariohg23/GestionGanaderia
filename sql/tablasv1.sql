@@ -103,54 +103,24 @@ VALUES (
 -- 3. Guardamos los cambios
 COMMIT;
 
-INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, nombre, observaciones, id_parcela)
+-- Ejemplo insertar becerro y parentesco.
+-- 1. Insertamos al becerro (0031)
+INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, observaciones, id_parcela)
+VALUES ('0031', 'Vaca', 'Limusina', 'H', TO_DATE('25/08/2021', 'DD/MM/YYYY'), 'ACTIVO', 'Negra', 1);
+
+-- 2. Insertamos el parentesco usando subconsultas para buscar los IDs reales
+INSERT INTO parentesco (id_cria, id_madre)
 VALUES (
-    '0709', 
-    'Vaca', 
-    'Limusina', 
-    'H', 
-    TO_DATE('25/08/2023', 'DD/MM/YYYY'), 
-    'ACTIVO', 
-    'Sesaza', 
-    'Pía colorada', 
-    1 -- Este es el ID de la parcela "Mi Carro"
+    (SELECT id_animal FROM animal WHERE crotal = '0031'), -- Busca el ID del becerro
+    (SELECT id_animal FROM animal WHERE crotal = '5283')  -- Busca el ID de la madre (Flaca)
 );
 
-INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, nombre, observaciones, id_parcela)
+-- 3. Insertamos el parto usando subconsulta para el ID de la madre
+INSERT INTO parto (id_madre, fecha_parto, observaciones)
 VALUES (
-    '3348', 
-    'Vaca', 
-    'Limusina', 
-    'H', 
-    TO_DATE('25/08/2021', 'DD/MM/YYYY'), 
-    'ACTIVO', 
-    'Margarita', 
-    'Amarilla', 
-    1 -- Este es el ID de la parcela "M Carro"
+    (SELECT id_animal FROM animal WHERE crotal = '5283'),
+    TO_DATE('20/07/2025', 'DD/MM/YYYY'),
+    'Nace en los arroyos, muerde zorra'
+);
 
-INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, nombre, observaciones, id_parcela)
-VALUES (
-    '0459', 
-    'Vaca', 
-    'Limusina', 
-    'H', 
-    TO_DATE('25/08/2022', 'DD/MM/YYYY'), 
-    'ACTIVO', 
-    'Jabata', 
-    'Colorada', 
-    1 -- Este es el ID de la parcela "M Carro"
-
-INSERT INTO animal (crotal, tipo_animal, raza, sexo, fecha_nacimiento, estado, nombre, observaciones, id_parcela)
-VALUES (
-    '5283', 
-    'Vaca', 
-    'Limusina', 
-    'H', 
-    TO_DATE('25/08/2023', 'DD/MM/YYYY'), 
-    'ACTIVO', 
-    'Flaca', 
-    'Negra', 
-    1 -- Este es el ID de la parcela "M Carro"
-
--- 3. Guardamos los cambios
 COMMIT;
