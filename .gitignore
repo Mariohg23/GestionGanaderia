@@ -1,4 +1,12 @@
+<<<<<<< HEAD
 bin/ 
 .settings/ 
 .priject 
 .classpath 
+=======
+/bin/
+.settings/
+.project
+.classpath
+*.jar
+>>>>>>> e0e20ddbc11398b6ed0b9794cf0c16d9c9abeceb
