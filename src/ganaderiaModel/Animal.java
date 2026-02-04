@@ -12,12 +12,16 @@ public class Animal {
 	private Date fechaNacimiento;
 	private String observaciones;
 	private int idParcela;
+	private String tipoAnimal;
+	private String estado;
+	private String origen;
+	private Date fechaAlta;
 	
 	// CONSTRUCTOR VACIO
 	public Animal() {}
 	
 	//CONSTRUCTOR LLENO
-	public Animal(int idAnimal, String crotal, String nombre, String raza, String sexo, Date fechaNacimiento, String observaciones, int idParcela) {
+	public Animal(int idAnimal, String crotal, String nombre, String raza, String sexo, Date fechaNacimiento, String observaciones, int idParcela, String tipoAnimal, String estado, String origen, Date fechaAlta) {
 		this.idAnimal = idAnimal;
         this.crotal = crotal;
         this.nombre = nombre;
@@ -26,6 +30,10 @@ public class Animal {
         this.fechaNacimiento = fechaNacimiento;
         this.observaciones = observaciones;
         this.idParcela = idParcela;
+        this.tipoAnimal = tipoAnimal;
+        this.estado = estado;
+        this.origen = origen;
+        this.fechaAlta = fechaAlta;
 	}
 
 	public int getIdAnimal() {
@@ -91,12 +99,44 @@ public class Animal {
 	public void setIdParcela(int idParcela) {
 		this.idParcela = idParcela;
 	}
+	
+	public String getTipoAnimal() {
+		return tipoAnimal;
+	}
+	
+	public void setTipoAnimal(String tipoAnimal) {
+		this.tipoAnimal = tipoAnimal;
+	}
+	
+	public String getEstado() {
+		return estado;
+	}
+	
+	public void setEstado(String estado) {
+		this.estado = estado;
+	}
+	
+	public String getOrigen() {
+		return origen;
+	}
+	
+	public void setOrigen(String origen) {
+		this.origen = origen;
+	}
+	
+	public Date getFechaAlta() {
+		return fechaAlta;
+	}
+	
+	public void setFechaAlta(Date fechaAlta) {
+		this.fechaAlta = fechaAlta;
+	}
 
 	@Override
 	public String toString() {
 		return "Animal [idAnimal=" + idAnimal + ", crotal=" + crotal + ", nombre=" + nombre + ", raza=" + raza
 				+ ", sexo=" + sexo + ", fechaNacimiento=" + fechaNacimiento + ", observaciones=" + observaciones
-				+ ", idParcela=" + idParcela + "]";
+				+ ", idParcela=" + idParcela + ", tipo animal="+ tipoAnimal + ", estado=" + estado + ", origen= " + origen + ", fecha alta= "+ fechaAlta + "]";
 	}
 	
 }
