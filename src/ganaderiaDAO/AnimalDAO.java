@@ -6,9 +6,6 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-
-
-
 public class AnimalDAO {
 	
 	public List<Animal> listarAnimales() {
@@ -36,14 +33,13 @@ public class AnimalDAO {
 	}
 
 	public boolean insertar(Animal a) {
-		String sql = "INSERT INTO animal (crotal, nombre, raza, sexo, fecha_nacimiento, observaciones, id_parcela) VALUES (?, ?, ?, ?, ?, ?, ?)";
+		String sql = "INSERT INTO animal (crotal, nombre, raza, sexo, fecha_nacimiento, observaciones, id_parcela, tipo_animal, estado, origen, fecha_alta) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
 		try (Connection con = ConexionBBDD.obtenerConexion();
 				PreparedStatement ps = con.prepareStatement(sql)){
 			ps.setString(1,  a.getCrotal());
 			ps.setString(2,  a.getNombre());
 			ps.setString(3,  a.getRaza());
 			ps.setString(4,  a.getSexo());
-			// Sentencia especial para convertir fecha java a fecha SQL
 			ps.setDate(5,  new java.sql.Date(a.getFechaNacimiento().getTime()));
 			ps.setString(6,  a.getObservaciones());
 			ps.setInt(7,  a.getIdParcela());
@@ -85,7 +81,3 @@ public class AnimalDAO {
 	        }
 	}
 }
-		
-
-
-
